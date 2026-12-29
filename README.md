@@ -65,7 +65,7 @@ Answer with inline citations + expandable source cards
 
 ## Live Demo
 
-**[Ask BoardGameOracle](https://openclawmac-mini.tail672961.ts.net:10000/)** · Up to 10 questions per visitor per day (UTC).
+**[Ask BoardGameOracle](https://openclawmac-mini.tail672961.ts.net:10000/)** · Up to 20 questions per visitor per day (UTC).
 
 The live demo uses local rulebook retrieval and OpenAI. The setup below describes the repository version.
 
