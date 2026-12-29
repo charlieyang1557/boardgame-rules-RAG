@@ -65,9 +65,9 @@ Answer with inline citations + expandable source cards
 
 ## Live Demo
 
-**[Ask BoardGameOracle](https://openclawmac-mini.tail672961.ts.net:10000/)** · Up to 20 questions per visitor per day (UTC).
+**[Ask BoardGameOracle](https://charlieyang1557.github.io/aboutme/boardgame/)** · Up to 20 questions per visitor per day (UTC).
 
-The live demo uses local rulebook retrieval and OpenAI. The setup below describes the repository version.
+GitHub Pages serves the chat and bilingual examples. Live answers use local rulebook retrieval on a Mac mini and the OpenAI API. The setup below describes the repository version.
 
 ## Screenshots
 
@@ -144,7 +144,7 @@ cd frontend && npx vitest run
 
 ### Deployment
 - Single-service Docker container (FastAPI serves React build via StaticFiles)
-- Live demo hosted on a Mac mini via Tailscale Funnel
+- Frontend on GitHub Pages, with a Mac mini serving live answers through Tailscale Funnel
 
 ## Project Structure
 
