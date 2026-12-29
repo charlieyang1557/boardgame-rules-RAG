@@ -65,7 +65,9 @@ Answer with inline citations + expandable source cards
 
 ## Live Demo
 
-Deployed on Railway: https://boardgame-rules-rag-production.up.railway.app
+**[Ask BoardGameOracle](https://openclawmac-mini.tail672961.ts.net:10000/)** · Up to 10 questions per visitor per day (UTC).
+
+The live demo uses local rulebook retrieval and OpenAI. The setup below describes the repository version.
 
 ## Screenshots
 
@@ -142,7 +144,7 @@ cd frontend && npx vitest run
 
 ### Deployment
 - Single-service Docker container (FastAPI serves React build via StaticFiles)
-- Railway (Hobby plan)
+- Live demo hosted on a Mac mini via Tailscale Funnel
 
 ## Project Structure
 
